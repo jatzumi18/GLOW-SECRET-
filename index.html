@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica CSS Botones</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="css/estilos23.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <a class="navbar-brand" href="index.html">INICIO</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarTogglerDemo02" aria-controls="navbarTogglerDemo02" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarTogglerDemo02">
+          <ul class="navbar-nav mr-auto mt-2 mt-lg-0">
+            <li class="nav-item active">
+              <a class="nav-link" href="riospag1.html">DESCUBRE<span class="sr-only">(current)</span></a>
+            </li>
+            <li class="nav-item active">
+              <a class="nav-link" href="riospag2.html">ARTICULOS<span class="sr-only">(current)</span></a>
+            </li>
+            <li class="nav-item active">
+              <a class="nav-link" href="riospag3.html">OFERTAS<span class="sr-only">(current)</span></a>
+            </li>
+            <li class="nav-item active">
+              <a class="nav-link" href="riospag4.html">TUTORIALES<span class="sr-only">(current)</span></a>
+            </li>
+            <li class="nav-item active">
+              <a class="nav-link" href="riospag5.html">SKINCARE<span class="sr-only">(current)</span></a>
+            </li>
+            <li class="nav-item active">
+              <a class="nav-link" href="pedidos.html">PEDIDOS<span class="sr-only">(current)</span></a>
+            </li>
+          </ul>
+          <form class="form-inline my-2 my-lg-0">
+            <input class="form-control mr-sm-2" type="search" placeholder="Search">
+            <button class="btn btn-outline-success my-2 my-sm-0" type="submit">BUSCAR</button>
+          </form>
+        </div>
+      </nav>    
+
+    <!-- FUENTE -->
+
+    <!-- CONTENIDO -->
+    <main class="contenedor">
+
+        <!-- PORTADA -->
+        <header class="hero">
+            <img src="imAgenes/imagen1.jpg" alt="">
+        </header>
+
+        <!-- PERFIL -->
+        <section class="perfil">
+
+            <img class="foto" src="imagenes/bestis.jpeg" alt="">
+
+            <h2>GLOW SECRET </h2>
+
+            <p>
+                ¡Bienvenidos a GLOW SECRET !<br><br> 
+                somos una pagina dedicada al cuidado de la piel  y resaltar la belleza natural.Aqui encontraras  consejos, productos y recomendaciones para resaltar tu mejor version y sentirte con mas  confianza cada dia .
+                <p>
+                  
+        </section>
+        <!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Modelo de Caja Margin</title>
+
+<style>
+
+/* FONDO */
+body{
+font-family: Arial, sans-serif;
+background:#f2f2f2;
+margin:0;
+padding:40px;
+}
+
+/* HOJA */
+.pagina{
+width:900px;
+background:white;
+margin:auto;
+padding:40px;
+box-shadow:0px 0px 10px rgba(0,0,0,0.2);
+}
+
+/* TITULO */
+h1{
+font-size:34px;
+color:rgb(236, 122, 210);
+margin-bottom:20px;
+}
+
+/* TEXTO */
+p{
+font-size:22px;
+line-height:1.5;
+color:#444;
+}
+
+/* CONTENEDOR DE IMAGENES */
+.galeria{
+margin-top:30px;
+
+display:grid;
+
+grid-template-columns:
+repeat(5, 1fr);
+
+gap:0;
+}
+
+/* TARJETAS */
+.card{
+border:2px solid rgb(221, 134, 160);
+background:rgb(218, 192, 213);
+}
+
+/* IMAGEN */
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+display:block;
+}
+
+/* TEXTO ABAJO */
+.info{
+padding:6px;
+font-size:10px;
+color:rgb(43, 35, 43);
+}
+
+/* LINEA INFERIOR */
+.linea{
+margin-top:40px;
+border-bottom:4px solid #dab1e2;
+}
+
+/* NUMERO DE PAGINA */
+.numero{
+margin-top:20px;
+width:70px;
+height:70px;
+border:4px solid #e4accf;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+color:rgb(194, 137, 161);
+font-size:24px;
+}
+
+</style>
+</head>
+<body>
+
+<div class="pagina">
+
+<h1>Propiedad del Modelo de Caja: PRODUCTOS MAS POPULARES</h1>
+
+<p>
+La propiedad margin permite establecer la separación que tendrán las cajas
+dentro de una página web. Hasta el momento hemos visto el Modelo de Caja
+aplicado a una sola caja, sin embargo, como se mencionó al principio,
+en una página web existen muchas cajas que le dan forma a nuestro sitio.
+Veamos un ejemplo real:
+</p>
+
+<div class="galeria">
+
+<div class="card">
+<img src="imagenes/css1.jpg">
+<div class="info">$600
+  crema hidratante
+</div>
+</div>
+
+<div class="card">
+<img src="imagenes/css2.jpg">
+<div class="info">$100 serum anti manchas </div>
+</div>
+
+<div class="card">
+<img src="imagenes/css3.jpg">
+<div class="info">$1200 serum con vitamina C</div>
+</div>
+
+<div class="card">
+<img src="imagenes/css4.jpg">
+<div class="info">$1300 serum </div>
+</div>
+
+<div class="card">
+<img src="imagenes/css5.jpg">
+<div class="info">$1000 crema  para poros abriertos </div>
+</div>
+
+<div class="card">
+<img src="imagenes/css6.jpg">
+<div class="info">$800  serum hidratante </div>
+</div>
+
+<div class="card">
+<img src="imagenes/css7.jpg">
+<div class="info">$500 aceite contorno de ojos </div>
+</div>
+
+<div class="card">
+<img src="imagenes/css8.jpg">
+<div class="info">$900 Tonico </div>
+</div>
+
+<div class="card">
+<img src="imagenes/css9.jpg">
+<div class="info">Moda casual invierno</div>
+</div>
+
+<div class="card">
+<img src="imagenes/css10.jpg">
+<div class="info">Estilo oscuro moderno</div>
+</div>
+
+</div>
+
+<div class="linea"></div>
+
+</div>
+
+</body>
+</html>
+
+        <!-- FOOTER -->
+        <footer>
+            <p>Tania rios lopez ,
+                Valdivia valdivia sideri jatzume 
+            </p>
+        </footer>
+        <a href="riospag1.html" class="btn"> PAGINA PRINCIPAL </a>
+    </main>
+    <script src="https://code.jquery.com/jquery-3.4.1.slim.min.js" integrity="sha384-J6qa4849blE2+poT4WnyKhv5vZF5SrPo0iEjwBvKU7imGFAV0wwj1yYfoRSJoZ+n" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js" integrity="sha384-wfSDF2E50Y2D1uUdj0O3uMBJnjuUD4Ih7YwaYd1iqfktj0Uod8GCExl3Og8ifwB6" crossorigin="anonymous"></script>
+
+
+</body>
+</html>
